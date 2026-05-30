@@ -1,6 +1,6 @@
-nombre = camilla
+nombre = "camilla"
 
-apellido = Dalto
+apellido = "cebolla"
 
 nombre = (nombre + apellido + "  " + "¿como estas?") 
 print(saludo)
